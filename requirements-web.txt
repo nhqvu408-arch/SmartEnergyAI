@@ -1,0 +1,3 @@
+# Cai vao .venv-web rieng de giu nguyen moi truong mo hinh .venv.
+streamlit>=1.67,<2
+pandas>=2.2,<4

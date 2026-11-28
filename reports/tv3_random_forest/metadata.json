@@ -1,0 +1,135 @@
+{
+  "model": "RandomForestRegressor",
+  "selected_variant": "tuned",
+  "selection_metric": "Validation RMSE",
+  "fit_data": "Train",
+  "target": "Appliances",
+  "target_unit": "Wh per 10-minute interval",
+  "raw_features": [
+    "date",
+    "T1",
+    "T2",
+    "T3",
+    "T4",
+    "T5",
+    "T6",
+    "T7",
+    "T8",
+    "T9",
+    "RH_1",
+    "RH_2",
+    "RH_3",
+    "RH_4",
+    "RH_5",
+    "RH_6",
+    "RH_7",
+    "RH_8",
+    "RH_9",
+    "T_out",
+    "Press_mm_hg",
+    "RH_out",
+    "Windspeed",
+    "Visibility",
+    "Tdewpoint"
+  ],
+  "model_features": [
+    "T1",
+    "T2",
+    "T3",
+    "T4",
+    "T5",
+    "T6",
+    "T7",
+    "T8",
+    "T9",
+    "RH_1",
+    "RH_2",
+    "RH_3",
+    "RH_4",
+    "RH_5",
+    "RH_6",
+    "RH_7",
+    "RH_8",
+    "RH_9",
+    "T_out",
+    "Press_mm_hg",
+    "RH_out",
+    "Windspeed",
+    "Visibility",
+    "Tdewpoint",
+    "hour",
+    "day_of_week",
+    "month"
+  ],
+  "params": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "criterion": "squared_error",
+    "max_depth": 10,
+    "max_features": 1.0,
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 5,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 100,
+    "n_jobs": -1,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "parameter_grid": {
+    "model__n_estimators": [
+      100,
+      200
+    ],
+    "model__max_depth": [
+      10,
+      20,
+      null
+    ],
+    "model__min_samples_leaf": [
+      1,
+      5
+    ]
+  },
+  "cv_n_splits": 3,
+  "search_seconds": 80.2084368000069,
+  "dataset_sha256": "2820bf712ad0275cb18b85a05250926100d8e65ebb9f4d2d016ca91ea152a25d",
+  "split_summary": [
+    {
+      "dataset": "Train",
+      "start_index": 0,
+      "stop_index_exclusive": 13814,
+      "rows": 13814,
+      "start_time": "2016-01-11 17:00:00",
+      "end_time": "2016-04-16 15:10:00"
+    },
+    {
+      "dataset": "Validation",
+      "start_index": 13814,
+      "stop_index_exclusive": 16774,
+      "rows": 2960,
+      "start_time": "2016-04-16 15:20:00",
+      "end_time": "2016-05-07 04:30:00"
+    },
+    {
+      "dataset": "Test",
+      "start_index": 16774,
+      "stop_index_exclusive": 19735,
+      "rows": 2961,
+      "start_time": "2016-05-07 04:40:00",
+      "end_time": "2016-05-27 18:00:00"
+    }
+  ],
+  "versions": {
+    "python": "3.14.5",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit_learn": "1.9.1",
+    "joblib": "1.6.0"
+  }
+}

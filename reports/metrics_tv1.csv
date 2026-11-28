@@ -1,0 +1,5 @@
+﻿model,split,mae,rmse,r2,fit_seconds,params
+DummyRegressor,Train,64.31107642878041,106.853424078282,0.0,0.083691900013946,"{""constant"": null, ""quantile"": null, ""strategy"": ""mean""}"
+DummyRegressor,Validation,53.967763314929236,92.39428817384207,-0.0033677620290730736,0.083691900013946,"{""constant"": null, ""quantile"": null, ""strategy"": ""mean""}"
+LinearRegression,Train,56.26767947681409,98.19839164834313,0.15543736726071578,0.05264270000043325,"{""copy_X"": true, ""fit_intercept"": true, ""n_jobs"": null, ""positive"": false, ""tol"": 1e-06}"
+LinearRegression,Validation,52.69882910285313,86.72242269842162,0.11603982512977296,0.05264270000043325,"{""copy_X"": true, ""fit_intercept"": true, ""n_jobs"": null, ""positive"": false, ""tol"": 1e-06}"

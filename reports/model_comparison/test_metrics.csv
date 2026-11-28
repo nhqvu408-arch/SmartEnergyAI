@@ -1,0 +1,2 @@
+﻿model,split,mae,rmse,r2,fit_seconds,fit_data
+GradientBoostingRegressor,Test,94.77086801724448,116.20918037638499,-0.635339251752586,10.168772600009106,Train + Validation
